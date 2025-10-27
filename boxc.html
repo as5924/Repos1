@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3 Boxes in One Line</title>
+  <style>
+    .container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap; /* makes it responsive */
+      gap: 20px;       /* adds space between boxes */
+      margin: 50px;
+    }
+
+    .card {
+      background: beige;
+      padding: 20px;
+      width: 150px;
+      text-align: center;
+      border: 2px solid #999;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">Bootstrap</div>
+  </div>
+</body>
+</html>
+

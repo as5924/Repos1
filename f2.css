@@ -1,0 +1,52 @@
+/* Style for the profile card */
+
+body {
+    background-color: #f5f6fa;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  .card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .card img {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+  }
+  
+  h2 {
+    color: #2f3640;
+    margin: 15px 0 5px;
+  }
+  
+  p {
+    color: #718093;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  
+  button {
+    background-color: #273c75;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  button:hover {
+    background-color: #40739e;
+  }
+  
